@@ -5,9 +5,6 @@
     cancel-in-progress: true    # 取消任何正在进行的相同并发组的工作流
 
   on:
-    schedule:
-      # 晚间任务：北京时间每天 20:55（UTC 12:55），提前 5 分钟抵消 GitHub 排队延迟，再随机延时 0-20 分钟
-      - cron: '55 12 * * *'
     workflow_dispatch:  # 手动触发
 
   jobs:
